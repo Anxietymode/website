@@ -1,30 +1,27 @@
 import React from 'react';
 import './Slider.css';
-import Woomen from "../../assets/Col (3).png";
-function Slider() {
+
+function Slider({ list }) {
   return (
     <div className="slider-section">
-      <div className="nav-arrow left-arrow">←</div>
+      <h2>{list.title}</h2>
       
-      <div className="slider-content">
-        <div className="slider-woman-container">
-          <img src= {Woomen} alt="" />
+      <div className="slider-content-layout">
+        <div className="slider-phone-wrapper">
+          <img src={list.phoneImg} alt="Slider Phone" className="slider-phone-img" />
         </div>
-        
-        <div className="slider-text-box">
-          <p className="testimonial-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
-          <p className="person-name">Alex R.</p>
+
+        <div className="slides-container">
+          {list.slides.map((slide, index) => (
+            <div className="slide-card" key={index}>
+              <p>"{slide.comment}"</p>
+              <h4>{slide.user}</h4>
+            </div>
+          ))}
         </div>
-      </div>
-      
-      <div className="nav-arrow right-arrow">→</div>
-      
-      <div className="slider-dots">
-        <div className="dot dot-active"></div>
-        <div className="dot"></div>
-        <div className="dot"></div>
       </div>
     </div>
   );
 }
+
 export default Slider;

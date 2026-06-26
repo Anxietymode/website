@@ -1,58 +1,62 @@
 .sekciya-tools {
-  padding: 120px 20px;
   background-color: #ffffff;
+  padding: 80px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: system-ui, -apple-system, sans-serif;
 }
 
 .zagolovok-po-centru {
-  text-align: center;
-  font-size: 40px;
+  font-size: 44px;
   font-weight: 800;
-  color: #111;
-  margin-bottom: 15px;
+  color: #0f172a;
+  margin-bottom: 16px;
+  text-align: center;
 }
 
 .podzagolovok-po-centru {
-  text-align: center;
-  color: #666;
-  max-width: 650px;
-  margin: 0 auto 80px auto;
   font-size: 16px;
+  color: #64748b;
   line-height: 1.6;
+  max-width: 700px;
+  text-align: center;
+  margin-bottom: 60px;
 }
 
 .flex-konteiner-tools {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 100px;
-  max-width: 1300px;
-  margin: 0 auto;
+  gap: 80px;
+  max-width: 1200px;
+  width: 100%;
 }
-
 
 .telefon-sleva {
-  position: relative;
-  width: 560px;
-  flex-shrink: 0;
+  flex: 1;
   display: flex;
   justify-content: center;
-  align-items: center;
-}
-
-.krug-na-fone {
-  position: absolute;
-  width: 600px;
-  height: 600px;
-  border: 1px solid #e5e7eb;
-  border-radius: 50%;
-  z-index: 1;
+  position: relative;
 }
 
 .PhoneTwo {
   width: 100%;
+  max-width: 480px;
   height: auto;
+  display: block;
   z-index: 2;
-  position: relative;
+}
+
+.krug-na-fone {
+  position: absolute;
+  width: 110%;
+  height: 110%;
+  border: 1px solid #fde047;
+  border-radius: 50%;
+  top: -5%;
+  z-index: 1;
+  pointer-events: none;
 }
 
 .tekst-sprava {
@@ -61,16 +65,17 @@
 }
 
 .zagolovok-h3 {
-  font-size: 28px;
-  margin-bottom: 20px;
-  color: #111;
+  font-size: 32px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 16px 0;
 }
 
 .sery-tekst {
-  color: #666;
-  line-height: 1.6;
   font-size: 16px;
-  margin-bottom: 35px;
+  color: #64748b;
+  line-height: 1.6;
+  margin: 0 0 32px 0;
 }
 
 .spisok-s-sinimi-liniyami {
@@ -82,21 +87,28 @@
 .punkt-spiska {
   display: flex;
   align-items: center;
-  font-weight: 600;
-  color: #333;
-  font-size: 18px;
+  gap: 16px;
 }
 
 .sinyaya-poloska {
   width: 4px;
   height: 24px;
   background-color: #3b82f6;
-  margin-right: 15px;
+  border-radius: 2px;
+}
+
+.punkt-spiska span {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0f172a;
 }
 
 @media (max-width: 1024px) {
-  .flex-konteiner-tools { flex-direction: column; text-align: center; gap: 50px; }
-  .telefon-sleva { width: 100%; max-width: 400px; }
-  .krug-na-fone { display: none; }
-  .punkt-spiska { justify-content: center; }
+  .flex-konteiner-tools {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .tekst-sprava {
+    max-width: 100%;
+  }
 }

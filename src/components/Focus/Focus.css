@@ -1,16 +1,15 @@
 .focus-blok {
   background-color: #ffffff;
-  padding: 100px 20px;
+  padding: 80px 20px;
   display: flex;
   flex-direction: column;
   align-items: center;
   font-family: system-ui, -apple-system, sans-serif;
 }
 
-
 .focus-header {
   text-align: center;
-  max-width: 800px;
+  max-width: 750px;
   margin-bottom: 60px;
 }
 
@@ -18,7 +17,7 @@
   font-size: 44px;
   font-weight: 800;
   color: #0f172a;
-  margin-bottom: 20px;
+  margin-bottom: 16px;
 }
 
 .focus-section-subtitle {
@@ -27,26 +26,24 @@
   line-height: 1.6;
 }
 
-
 .focus-content {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 100px;
+  gap: 80px;
   max-width: 1200px;
   width: 100%;
 }
 
-
 .focus-left {
   flex: 1;
   display: flex;
-  justify-content: flex-end;
+  justify-content: center;
 }
 
 .focus-phone-mockup {
   width: 100%;
-  max-width: 580px; 
+  max-width: 480px;
 }
 
 .focus-phone-mockup img {
@@ -55,21 +52,19 @@
   display: block;
 }
 
-
 .focus-right {
   flex: 1;
-  max-width: 550px;
+  max-width: 500px;
   display: flex;
   flex-direction: column;
-  gap: 35px;
+  gap: 28px;
 }
 
 .focus-item {
   display: flex;
-  gap: 24px;
+  gap: 20px;
   align-items: flex-start;
 }
-
 
 .focus-line {
   width: 4px;
@@ -78,23 +73,21 @@
 }
 
 .focus-line-blue {
-  height: 100%;
   align-self: stretch;
   background-color: #3b82f6;
 }
 
 .focus-line-gray {
-  height: 24px;
-  background-color: #e2e8f0; 
-  margin-top: 2px;
+  height: 20px;
+  background-color: #e2e8f0;
+  margin-top: 4px;
 }
 
-
 .focus-item-text h3 {
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 700;
   color: #0f172a;
-  margin: 0 0 12px 0;
+  margin: 0 0 8px 0;
 }
 
 .focus-item-text p {
@@ -103,7 +96,6 @@
   line-height: 1.6;
   margin: 0;
 }
-
 
 .focus-bottom-action {
   margin-top: 60px;
@@ -118,29 +110,11 @@
   font-size: 16px;
   font-weight: 600;
   cursor: pointer;
-  transition: background-color 0.2s ease;
 }
-
-.focus-btn-primary:hover {
-  background-color: #2563eb;
-}
-
 
 @media (max-width: 1024px) {
   .focus-content {
     flex-direction: column;
-    gap: 50px;
-  }
-  
-  .focus-left {
-    justify-content: center;
-  }
-
-  .focus-phone-mockup {
-    max-width: 450px;
-  }
-
-  .focus-right {
-    max-width: 100%;
+    gap: 40px;
   }
 }

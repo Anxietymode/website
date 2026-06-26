@@ -7,7 +7,7 @@ function Hero() {
       <div className="left-side">
         <h1 className="big-title">Building apps just<br/>got easier</h1>
         <p className="small-text">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          Aliquam vel platea curabitur sit vestibulum egestas sit id lorem. Aliquet neque, dui sed eget scelerisque. Non at at venenatis tortor amet feugiat ullamcorper in. Odio vulputate cras vel lacinia turpis volutpat adipiscing. Sollicitudin at velit, blandit tempus nunc in.
         </p>
         <div className="knopki-ryadom">
           <button className="knopka-blue">Get Started</button>

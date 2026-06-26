@@ -1,80 +1,82 @@
 .slider-section {
+  background-color: #ffffff;
+  padding: 80px 20px;
   display: flex;
-  justify-content: center;
+  flex-direction: column;
   align-items: center;
-  padding: 120px 20px;
-  background-color: #f8fafc;
-  position: relative;
-  gap: 60px;
+  font-family: system-ui, -apple-system, sans-serif;
 }
 
-.slider-content {
+.slider-section h2 {
+  font-size: 44px;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 60px;
+  text-align: center;
+}
+
+
+.slider-content-layout {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 80px;
   max-width: 1200px;
   width: 100%;
 }
 
 
-.slider-woman-container {
-  width: 460px;
-  height: 460px;
-  flex-shrink: 0;
-}
-
-.slider-woman-container img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border-radius: 32px;
-}
-
-.slider-text-box {
+.slider-phone-wrapper {
   flex: 1;
-}
-
-.testimonial-text {
-  color: #1e293b;
-  line-height: 1.6;
-  font-size: 24px; 
-  font-style: italic;
-  margin-bottom: 25px;
-}
-
-.person-name {
-  font-weight: bold;
-  color: #3b82f6;
-  font-size: 20px;
-}
-
-.nav-arrow {
-  font-size: 56px;
-  color: #cbd5e1;
-  cursor: pointer;
-  user-select: none;
-}
-
-.slider-dots {
-  position: absolute;
-  bottom: 35px;
   display: flex;
-  gap: 8px;
+  justify-content: center;
 }
 
-.dot {
-  width: 100px; 
-  height: 4px;
-  background-color: #cbd5e1;
-  border-radius: 2px;
+.slider-phone-img {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  display: block;
 }
 
-.dot-active {
-  background-color: #3b82f6;
+
+.slides-container {
+  flex: 1;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
 }
+
+.slide-card {
+  background-color: #f8fafc;
+  padding: 32px;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+}
+
+.slide-card p {
+  font-size: 16px;
+  color: #334155;
+  line-height: 1.7;
+  font-style: italic;
+  margin: 0 0 16px 0;
+}
+
+.slide-card h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
 
 @media (max-width: 1024px) {
-  .slider-content { flex-direction: column; text-align: center; gap: 40px; }
-  .slider-woman-container { width: 300px; height: 300px; }
-  .nav-arrow { display: none; }
+  .slider-content-layout {
+    flex-direction: column; 
+    gap: 40px;
+  }
+  .slides-container {
+    max-width: 100%;
+  }
 }

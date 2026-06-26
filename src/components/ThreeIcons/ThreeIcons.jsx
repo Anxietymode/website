@@ -1,25 +1,23 @@
 import React from 'react';
 import './ThreeIcons.css';
+import { featuresMock } from "../Hero/java"; 
 
 function ThreeIcons() {
   return (
-    <div className="tri-bloka-wrap">
-      <div className="odin-blok">
-        <div className="kruglaya-ikona red-bg">📦</div>
-        <h3>Feature one</h3>
-        <p>Short description text goes here.</p>
-      </div>
-      <div className="odin-blok">
-        <div className="kruglaya-ikona yellow-bg">⚡</div>
-        <h3>Feature two</h3>
-        <p>Short description text goes here.</p>
-      </div>
-      <div className="odin-blok">
-        <div className="kruglaya-ikona blue-bg">🛡️</div>
-        <h3>Feature three</h3>
-        <p>Short description text goes here.</p>
+    <div className="three-icons-section">
+      <div className="tri-bloka-wrap">
+        {featuresMock.map((feature) => (
+          <div className="odin-blok" key={feature.id}>
+            <div className={`kruglaya-ikona ${feature.bgClass}`}>
+              {feature.icon}
+            </div>
+            <h3>{feature.title}</h3>
+            <p>{feature.description}</p>
+          </div>
+        ))}
       </div>
     </div>
   );
 }
+
 export default ThreeIcons;
